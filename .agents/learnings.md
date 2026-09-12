@@ -7,7 +7,8 @@ Permite a la IA calibrar su mentoría según los puntos ciegos reales del estudi
 
 ## Invariantes y Convenciones del Repositorio
 - **Standard de Anotaciones:** Todo código incluye bloque `/* @title ... */` parseable por `obsidian-query`.
-- **Inverted PBL:** Los conceptos de lunes a viernes alimentan el hito semanal del sábado en `projects/`.
+- **Cadencia Semanal:** Lunes a Viernes (Katas de concepto dirigidas por la IA) vs Sábado (Milestone de Proyecto en `projects/` donde el alumno es 100% autor y arquitecto) vs Domingo (Tick semanal y Zettels).
+- **Autoría Exclusiva en Proyectos:** En `projects/*/docs/` y `projects/*/src/`, el alumno diseña, escribe pseudocódigo y programa. La IA actúa como Peer Reviewer crítico (desafiando edge cases); estrictamente prohibido prefabricar o redactar docs de proyectos.
 - **Single-Focus Invariant:** 1 sola pregunta o quiz por turno; cero sobrecarga cognitiva.
 - **Code is the Answer:** La producción de código o ejecución de comandos anula de inmediato preguntas teóricas previas.
 
