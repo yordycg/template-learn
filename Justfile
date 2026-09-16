@@ -6,6 +6,14 @@ set shell := ["bash", "-uc"]
 default:
     @just --list
 
+# Comprueba que el entorno de estudio y herramientas estén listos
+setup:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    test -f status.md || { echo "Falta status.md"; exit 1; }
+    test -f .pi/settings.json || echo "⚠ Falta .pi/settings.json para aislamiento de skills."
+    echo "✓ Learning Cockpit listo."
+
 # Muestra el panel operativo y la semana actual de status.md
 status:
     @head -n 50 status.md
