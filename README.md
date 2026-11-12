@@ -1,5 +1,10 @@
 # Learning Cockpit Template (Pilar 1: Learn)
 
+> **Congelado el 2026-11-12.** La fuente de verdad del pilar Learn es
+> [`yordycg/learning-path`](https://github.com/yordycg/learning-path). Si
+> aparece un segundo repo, clona `learning-path` o desarchiva este template; no
+> se mantiene en paralelo.
+
 Plantilla oficial para repositorios de estudio y asimilación técnica guiada por IA en la arquitectura de 2 Pilares.
 
 ## 🏛️ Filosofía
