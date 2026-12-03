@@ -1,46 +1,91 @@
-# Learning Cockpit Template (Pilar 1: Learn)
+# Learning Cockpit Template — concept-first
 
-> **Congelado el 2026-11-12.** La fuente de verdad del pilar Learn es
-> [`yordycg/learning-path`](https://github.com/yordycg/learning-path). Si
-> aparece un segundo repo, clona `learning-path` o desarchiva este template; no
-> se mantiene en paralelo.
+> **Estado:** v0.2 draft. El scaffold se extrae del piloto
+> `yordycg/learning-robotics`. Hasta que v0.2 se valide,
+> [`yordycg/learning-path`](https://github.com/yordycg/learning-path) sigue siendo
+> la fuente activa del pilar Learn.
 
-Plantilla oficial para repositorios de estudio y asimilación técnica guiada por IA en la arquitectura de 2 Pilares.
+Plantilla para repositorios de estudio **domain-agnostic**: sirve para
+programación, robótica, fotografía, emprendimiento, comunicación o cualquier
+dominio que se pueda descomponer en conceptos, práctica y evidencia.
 
-## 🏛️ Filosofía
-- **Code-First:** Produce código antes de consumir teoría; el recurso just-in-time se abre solo si el intento falla.
-- **Inverted Project-Based Learning (PBL):** De lunes a viernes se dominan conceptos diarios para desbloquear el proyecto integrador en `projects/` los sábados.
-- **Notas en Código (`@annotations`):** El código es la fuente de verdad. Las anotaciones estructuradas se extraen automáticamente a Obsidian al cerrar sesión.
-- **Cajas ASCII en Terminal:** Grafos y dependencias visuales legibles directamente en el CLI.
+## 🧠 Principio
 
-## 📂 Estructura del Repositorio
 ```text
-├── 1-basics/                                # Nivel inicial o Bloque Temático
-│   └── 01-starter-concept/                  # Unidad atómica de concepto
-│       ├── 1-concept-demo.c                 # Código de estudio con cabecera @annotations
-│       └── exercises/                       # Katas complementarias y stretch goals del concepto
-│           └── 01-drill.c
-├── 2-advanced/                              # Nivel intermedio
-├── 3-expert/                                # Nivel avanzado
-├── projects/                                # Inverted PBL (milestone de integración)
-│   └── starter-project/                     # Proyecto construido semana a semana
-│       ├── docs/
-│       └── src/
-├── docs/
-│   └── roadmap.md                           # Roadmap estratégico de la disciplina
-├── .agents/
-│   └── learnings.md                         # Memoria cross-cliente persistente
-├── AGENTS.md                                # Reglas de mentoría, Single-Focus y anotaciones
-├── status.md                                # Panel operativo semanal y Contrato de la Kata
-├── session-log.md                           # Historial permanente de sesiones
-├── calendario.md                            # Ritmo y bloques estacionales
-└── README.md
+Concept-first · practice-driven · evidence-gated
 ```
 
-## 🚀 Cómo operar con IA en este repositorio
-1. Abre tu terminal en este directorio (`cd <repo>`).
-2. Inicia tu agente preferido (`pi`, `opencode` o `agy`).
-3. Pregunta: **"¿Qué toca hoy?"** $\to$ El agente leerá `status.md` y te entregará **La Kata del Día**.
-4. Escribe tu intento code-first en el archivo indicado dentro de la carpeta del concepto.
-5. Documenta tus descubrimientos y dudas en la cabecera estructurada (`@title`, `@learn`, `@open_questions`, `@connect_with`).
-6. Cierra la sesión: el agente responderá tus `@open_questions`, registrará el avance en `status.md` / `session-log.md` y generará la nota permanente en tu bóveda de Obsidian Zettelkasten.
+- **Concept-first:** primero objetivo, vocabulario y modelo mental.
+- **Practice-driven:** se aprende haciendo.
+- **Evidence-gated:** no se avanza sin recall, explicación y aplicación.
+
+**Code-first no es el núcleo.** Es el medio de práctica del pack de programación.
+En fotografía es la cámara; en emprendimiento, una entrevista; en comunicación,
+una grabación.
+
+## 🔁 El bucle
+
+```text
+Objetivo → Diagnóstico → Mapa de skills → Concepto y términos
+→ Ejemplo resuelto → Predicción → Práctica → Evidencia → Repaso → Proyecto
+```
+
+El proyecto no es el premio final: es donde se prueba la transferencia.
+
+## 📂 Estructura
+
+```text
+├── AGENTS.md                 # contrato del agente
+├── docs/
+│   ├── core.md               # teoría del template
+│   ├── session.md            # contrato de sesión
+│   ├── curriculum-schema.md  # schema de curriculum.yaml
+│   ├── research/             # evidencia, métodos, AI tutors
+│   └── roadmap.md            # roadmap del repo (scaffold)
+├── packs/                    # programación, fotografía, emprendimiento, comunicación
+├── projects/                 # proyecto integrador (autoría del alumno)
+├── 1-basics/, 2-advanced/, 3-expert/  # scaffold legacy de programación
+└── Justfile
+```
+
+El scaffold `1-basics/2-advanced/3-expert` es del pack de programación; no es un
+invariante del core.
+
+## 🚀 Cómo empezar
+
+1. Clona el template o crea un repo desde él.
+2. Abre el repo con tu agente (`opencode`, `pi` o `agy`).
+3. Pide: **“¿qué toca hoy?”**.
+4. El agente sigue [`docs/session.md`](docs/session.md): diagnóstico, concepto,
+   ejemplo, predicción, práctica y evidencia.
+5. Tú escribes el artefacto; el agente no lo escribe.
+
+## 🧩 Packs
+
+| Pack | Medio de práctica | Artefacto |
+| :--- | :--- | :--- |
+| Programación | Código + tests | Archivo, test, commit |
+| Fotografía | Fotos + edición | Serie de 6–10 fotos |
+| Emprendimiento | Entrevistas, landing, pitch | Notas, landing, deck |
+| Comunicación | Grabación | Audio/video + rúbrica |
+
+Ver [`packs/README.md`](packs/README.md).
+
+## 📚 Documentos canónicos
+
+- [`docs/core.md`](docs/core.md) — teoría y principios.
+- [`docs/session.md`](docs/session.md) — contrato de sesión.
+- [`docs/curriculum-schema.md`](docs/curriculum-schema.md) — schema.
+- [`packs/README.md`](packs/README.md) — packs.
+- [`docs/research/README.md`](docs/research/README.md) — evidencia y recursos.
+- [`AGENTS.md`](AGENTS.md) — reglas del agente.
+
+## 🧪 Estado
+
+v0.2 se está extrayendo del piloto `learning-robotics`:
+
+- ledger de evidencia;
+- `just due`, `just close`, `just context`;
+- schema con `definition/why/terms/examples/misconceptions/practice/evidence`.
+
+Hasta que el piloto cierre, no se usa para proyectos nuevos.
