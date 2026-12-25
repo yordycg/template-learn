@@ -46,6 +46,8 @@ y gobernanza; el catálogo es investigación del template.
 
 ## 4. Triage
 
+> Captura previa: los enlaces y videos de YouTube entran primero por Karakeep (`youtube-karakeep-sync` en `linux-desktop` para la playlist no listada `"Para ver"`). A `inbox.md` llega solo lo ya filtrado hacia investigación del template; ver el mapa completo en `agent-workbench/docs/resources/README.md`.
+
 1. El link entra en `inbox.md` con título, URL y por qué.
 2. El agente lo abre y verifica.
 3. Asigna ID y lo mueve a la categoría.
